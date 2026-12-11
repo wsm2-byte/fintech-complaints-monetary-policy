@@ -1,6 +1,6 @@
 # Funding Structure and Service Quality: Fintech Lenders, Banks, and Monetary Policy Shocks
 
-FIN 611 final paper code (William Mitchell, NJIT). Tests whether consumer-complaint
+Tests whether consumer-complaint
 outcomes at fintech lenders respond differently than at banks to Federal Reserve
 target-rate changes, using the CFPB Consumer Complaint Database.
 
